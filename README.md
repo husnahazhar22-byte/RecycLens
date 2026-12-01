@@ -56,11 +56,6 @@ Screenshots of the homepage, image upload interface, recognition result and recy
 - [ ] Recycling centre and collector directory.
 - [ ] User testing and improvements.
 
-## 🔗 Project Links
-
-- Interactive Prototype: [Insert your Figma Make link]
-- UI/UX Design: [Insert your Figma design link]
-
 ## 👩‍💻 About the Project
 
 Developed as a personal learning and portfolio project to explore the integration of artificial intelligence, computer vision and web application development.
